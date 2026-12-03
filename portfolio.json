@@ -1,0 +1,10 @@
+{
+  "title": "Gaming Room Access",
+  "description": "A beginner Python program that determines whether a user can enter a gaming room based on their age using conditional logic.",
+  "category": "Python",
+  "year": 2026,
+  "status": "Completed",
+  "technologies": ["Python"],
+  "icon": "gamepad-2",
+  "live_url": ""
+}
